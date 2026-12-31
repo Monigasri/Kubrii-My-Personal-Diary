@@ -1,0 +1,170 @@
+/* ============================================================
+   KUBRII — Design Tokens
+   Richer lavender editorial palette & typography system
+   ============================================================ */
+
+:root {
+  /* Core brand palette (exact requested values) */
+  --color-bg: #f4eff8;              /* Main background */
+  --color-lavender-light: #e4d4ef;  /* Light lavender */
+  --color-lavender-medium: #cbb1dc; /* Medium lavender */
+  --color-orchid: #a987c0;          /* Orchid */
+  --color-primary: #8b679f;         /* Primary purple */
+  --color-deep-purple: #684b7b;     /* Deep purple */
+  --color-blush: #f0dde5;           /* Blush pink */
+  --color-card: #fffefc;            /* Ivory cards */
+  --color-text: #493b52;            /* Main text */
+  --color-text-secondary: #776b80;  /* Secondary text */
+  --color-border: #dccce5;          /* Borders */
+
+  /* Semantic aliases (keep existing & future components in sync) */
+  --color-lavender: var(--color-lavender-light);
+  --color-lavender-deep: var(--color-lavender-medium);
+  --color-lavender-soft: #eadcf3;
+  --color-lavender-tint: #eee4f5;
+  --color-lavender-rich: #d9c2e8;
+  --color-blush-soft: #f5e6ed;
+  --color-ivory-muted: #f5eef2;
+  --color-ink-soft: #5c4d66;
+  --color-on-primary: #fffefc;
+  --color-on-dark: #fffefc;
+  --color-border-strong: #c8b0d7;
+  --color-border-dashed: #b697c9;
+  --color-accent-ink: #684b7b;
+  --color-primary-hover: #79568d;
+  --color-primary-active: #5a406b;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.9375rem;  /* 15px */
+  --text-md: 1rem;         /* 16px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.625rem;     /* 26px */
+  --text-2xl: 2.125rem;    /* 34px */
+  --text-3xl: 2.75rem;     /* 44px */
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 9999px;
+
+  /* Layered purple-tinted editorial shadows */
+  --shadow-xs: 0 1px 3px rgba(73, 59, 82, 0.06);
+  --shadow-sm: 0 5px 18px rgba(104, 75, 123, 0.09), 0 1px 3px rgba(73, 59, 82, 0.05);
+  --shadow-md: 0 12px 30px rgba(104, 75, 123, 0.13), 0 3px 8px rgba(73, 59, 82, 0.06);
+  --shadow-hover: 0 16px 34px rgba(104, 75, 123, 0.17), 0 4px 12px rgba(169, 135, 192, 0.24);
+  --shadow-primary: 0 6px 16px rgba(104, 75, 123, 0.28), 0 2px 4px rgba(73, 59, 82, 0.12);
+  --shadow-primary-hover: 0 10px 22px rgba(104, 75, 123, 0.36), 0 3px 6px rgba(73, 59, 82, 0.14);
+
+  /* Layout dimensions */
+  --sidebar-width: 264px;
+  --topbar-height: 68px;
+  --content-max-width: 1180px;
+
+  /* Transitions */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-soft);
+  --transition-base: 280ms var(--ease-soft);
+
+  /* Subtle organic paper grain texture (pure SVG data URI) */
+  --paper-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.036'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   THEME VARIATIONS
+   ============================================================ */
+:root[data-theme='light-lavender'] {
+  --color-bg: #f8f5fc;
+  --color-lavender-light: #efe6f7;
+  --color-lavender-medium: #dccbe9;
+  --color-orchid: #be9ed4;
+  --color-primary: #9c79b3;
+  --color-deep-purple: #78578d;
+  --color-blush: #f5e7ee;
+  --color-card: #fffefc;
+  --color-text: #493b52;
+  --color-text-secondary: #7c6f85;
+  --color-border: #e5d8ee;
+  --color-lavender-soft: #f3ecfa;
+  --color-lavender-tint: #f5effb;
+  --color-lavender-rich: #e5d4f2;
+  --color-border-strong: #d5c1e4;
+  --color-border-dashed: #c5a9da;
+  --color-accent-ink: #78578d;
+  --color-primary-hover: #8865a0;
+  --color-primary-active: #684b7b;
+}
+
+:root[data-theme='deep-lavender'] {
+  --color-bg: #ede5f4;
+  --color-lavender-light: #dac6ea;
+  --color-lavender-medium: #bc9dd3;
+  --color-orchid: #9671b2;
+  --color-primary: #724f8b;
+  --color-deep-purple: #523667;
+  --color-blush: #ebd3df;
+  --color-card: #fcf9fe;
+  --color-text: #392b42;
+  --color-text-secondary: #685972;
+  --color-border: #cbb4dc;
+  --color-lavender-soft: #e2d1f0;
+  --color-lavender-tint: #e7daf3;
+  --color-lavender-rich: #cfb5e3;
+  --color-border-strong: #b697cd;
+  --color-border-dashed: #9c77b8;
+  --color-accent-ink: #523667;
+  --color-primary-hover: #614079;
+  --color-primary-active: #452c57;
+}
+
+/* ============================================================
+   FONT SIZE & LAYOUT DENSITY PREFERENCES
+   ============================================================ */
+:root[data-font-size='small'] {
+  font-size: 14px;
+}
+
+:root[data-font-size='medium'] {
+  font-size: 15px;
+}
+
+:root[data-font-size='large'] {
+  font-size: 16.5px;
+}
+
+:root[data-density='compact'] {
+  --space-6: 1.15rem;
+  --space-7: 1.35rem;
+  --space-8: 1.5rem;
+  --space-10: 1.9rem;
+}
+
+:root[data-density='comfortable'] {
+  --space-6: 1.35rem;
+  --space-7: 1.55rem;
+  --space-8: 1.75rem;
+  --space-10: 2.2rem;
+}
+
+:root[data-paper-grain='off'] {
+  --paper-grain: none;
+}
